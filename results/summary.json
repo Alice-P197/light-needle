@@ -1,0 +1,70 @@
+{
+  "model": "scalar paraxial Fresnel, rotationally symmetric",
+  "parameters": {
+    "wavelength_nm": 632.8,
+    "element_radius_mm": 2.0,
+    "beam_waist_mm": 1.0,
+    "z_range_mm": [
+      10.0,
+      45.0
+    ],
+    "flat_window_mm": [
+      18.0,
+      32.0
+    ],
+    "x_max_um": 50.0,
+    "n_r": 8192,
+    "n_r_xz": 4096,
+    "n_z_xz": 241,
+    "n_z_axial": 1201,
+    "n_x": 161
+  },
+  "phase_design": {
+    "method": "local axicon angle, linear interpolation between radial nodes, L-BFGS-B minimizing axial std/mean",
+    "node_radii_mm": [
+      0.0,
+      0.28571428571428575,
+      0.5714285714285715,
+      0.8571428571428572,
+      1.142857142857143,
+      1.4285714285714288,
+      1.7142857142857144,
+      2.0
+    ],
+    "theta_nodes_rad": [
+      0.02087366731724892,
+      0.021544561280269568,
+      0.020465489518120206,
+      0.020352366154236856,
+      0.01427448208536771,
+      0.020228211321449134,
+      0.023348107767973934,
+      0.020685283454277455
+    ],
+    "opd_at_edge_waves": 63.65933428738946,
+    "cost": 0.006160279732328534,
+    "optimizer_success": true
+  },
+  "metrics": {
+    "z_center_mm": 25.0,
+    "axial_flatness_pv_percent": 3.2914571262794787,
+    "axial_std_percent": 0.646168080557406,
+    "axial_min_over_max": 0.9675234346617234,
+    "fwhm_um_at_z_center": 10.986130813020303,
+    "fwhm_um_samples": {
+      "18": 10.694582816814588,
+      "25": 10.986130813020303,
+      "32": 11.074582122980681
+    },
+    "first_sidelobe_ratio": 0.16243843984404574
+  },
+  "files": {
+    "xz_intensity": "fig1_xz_intensity.png",
+    "profiles": "fig2_profiles.png",
+    "phase_element": "fig3_phase_element.png",
+    "data_npz": "light_needle_data.npz",
+    "phase_design_cache": "phase_design.json",
+    "summary_json": "summary.json"
+  },
+  "runtime_s": 27.476352800033055
+}
